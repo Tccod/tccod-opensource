@@ -137,7 +137,7 @@
               <strong>資料集</strong>
               <ul>
                 <li>
-                  <nuxt-link to="/search" title="前往 所有資料集">所有資料集</nuxt-link>
+                  <nuxt-link to="/dataset" title="前往 所有資料集">所有資料集</nuxt-link>
                 </li>
                 <li>
                   <nuxt-link to="/categories" title="前往 分類專區">分類專區</nuxt-link>
@@ -172,14 +172,6 @@
                 </li>
                 <li>
                   <nuxt-link to="/license-terms" title="前往 授權條款">授權條款</nuxt-link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <strong>我想要更多</strong>
-              <ul>
-                <li>
-                  <nuxt-link to="/suggests" title="前往 我想要更多">我想要更多</nuxt-link>
                 </li>
               </ul>
             </div>

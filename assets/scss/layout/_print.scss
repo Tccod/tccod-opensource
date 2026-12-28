@@ -17,8 +17,7 @@
   }
   a {
     page-break-inside: avoid;
-    word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: anywhere;
     text-decoration: underline;
   }
   img {

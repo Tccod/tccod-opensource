@@ -247,7 +247,7 @@ export default defineComponent({
   head() {
     const pageTitle = this.pageTitle
     const content = '提供瞭解' + process.env.WEBSITE_NAME + pageTitle
-    const url = this.$config.baseURL + this.$nuxt.$route.path
+    const url = (process.env.NUXT_PUBLIC_BASE_URL || 'Domain name') + this.$nuxt.$route.path
     return {
       title: this.pageTitle,
       meta: [

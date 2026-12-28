@@ -22,7 +22,6 @@
       flex-direction: row;
       justify-content: space-between;
       @media screen and (max-width: nth($breakpoint, 1)) {
-        // flex-direction: column;
         gap: 1rem;
       }
       .general-list-item-subinfo {

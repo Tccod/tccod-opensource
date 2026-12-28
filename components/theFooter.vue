@@ -24,7 +24,7 @@
                 href="https://data.gov.tw/"
                 title="另開視窗前往 政府資料開放平臺"
                 target="_blank"
-                ref="noreferrer noopener"
+                rel="noreferrer noopener"
               >
                 政府資料開放平臺
               </a>
@@ -36,7 +36,7 @@
           <li>
             <small>
                 This site is protected by reCAPTCHA and the Google
-                <a href="https://policies.google.com/privacy" title="另開視窗 前往Privacy Policy" target="_blank" rel="noopener noreferrer">Privacy Policy<</a> and
+                <a href="https://policies.google.com/privacy" title="另開視窗 前往Privacy Policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and
                 <a href="https://policies.google.com/terms" title="另開視窗 前往Terms of Service" target="_blank" rel="noopener noreferrer">Terms of Service</a> apply.
             </small>
           </li>
@@ -51,7 +51,7 @@
   </footer>
 </template>
 <script lang="ts">
-import { defineComponent, ref, useAsync } from '@nuxtjs/composition-api'
+import { defineComponent, ref } from '@nuxtjs/composition-api'
 export default defineComponent({
   setup(props,{emit, root}) {
     const visit_count = ref(10800);

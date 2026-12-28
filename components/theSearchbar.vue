@@ -33,7 +33,7 @@
             </svg>
           </li>
           <li class="hotword-item" v-for="item in hotKeywordList">
-            <nuxt-link :to="'/search?q='+item.query">{{ item.query }}</nuxt-link>
+            <nuxt-link :to="{ path: '/dataset', query: { q: item.query } }">{{ item.query }}</nuxt-link>
           </li>
         </ul>
       </div>

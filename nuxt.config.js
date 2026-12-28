@@ -11,10 +11,13 @@ export default {
       { hid: 'description', name: 'description', content: process.env.WEBSITE_DESCRIPTION || '網站描述' },
       { hid: 'keywords', name: 'keywords', content: process.env.WEBSITE_KEYWORDS || '網站關鍵字' },
       { name: 'format-detection', content: 'telephone=no' }
-    ],
-    link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }
     ]
+  },
+
+  // 建置時寫入程式，讓瀏覽器端也能取得設定值；修改 .env 後需重新建置
+  env: {
+    NUXT_PUBLIC_BASE_URL: process.env.NUXT_PUBLIC_BASE_URL || '',
+    WEBSITE_NAME: process.env.WEBSITE_NAME || '網站名稱',
   },
 
   // Global CSS: https://go.nuxtjs.dev/config-css

@@ -7,7 +7,7 @@
       <h2 class="page-title">
         <span>
           {{ pageTitle }}
-          <svg class="award" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 576 512">
+          <svg class="award" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 576 512" aria-hidden="true">
             <path fill="#bfbfbf" d="M309 106c11.4-7 19-19.7 19-34c0-22.1-17.9-40-40-40s-40 17.9-40 40c0 14.4 7.6 27 19 34L209.7 220.6c-9.1 18.2-32.7 23.4-48.6 10.7L72 160c5-6.7 8-15 8-24c0-22.1-17.9-40-40-40S0 113.9 0 136s17.9 40 40 40c.2 0 .5 0 .7 0L86.4 427.4c5.5 30.4 32 52.6 63 52.6H426.6c30.9 0 57.4-22.1 63-52.6L535.3 176c.2 0 .5 0 .7 0c22.1 0 40-17.9 40-40s-17.9-40-40-40s-40 17.9-40 40c0 9 3 17.3 8 24l-89.1 71.3c-15.9 12.7-39.5 7.5-48.6-10.7L309 106z"/>
           </svg>
         </span>
@@ -179,7 +179,7 @@
       <div class="top-table" >
         <table>
           <tr>
-            <th scope="row" width="30%">資料名稱</th>
+            <th scope="row">資料名稱</th>
             <td>{{ data.title }}</td>
           </tr>
           <tr>
@@ -218,7 +218,7 @@
       <div class="top-table">
         <table>
           <tr>
-            <th scope="row" width="30%">API位址</th>
+            <th scope="row">API位址</th>
             <td>{{ chooeResourceItem.url }}</td>
           </tr>
           <tr>
@@ -332,7 +332,7 @@ export default defineComponent({
       org_name: '臺中市政府社會局',
       maintainer_organization_name: '臺中市政府社會局',
       maintainer_name: '藍星球',
-      maintainer_phone: '(04)22289111分機37226',
+      maintainer_phone: '(04)0000-0000分機000',
       update_freq_desc: '每季',
       charge: '免費',
       keywords: '公務統計報表、社會救助通報、公務統計報表、社會救助通報、公務統計報表、社會救助通報',
@@ -449,7 +449,7 @@ export default defineComponent({
   head() {
     const pageTitle = this.pageTitle;
     const content = (process.env.WEBSITE_NAME || '網站名稱') + '資料集：' + pageTitle;
-    const url = (process.env.NUXT_PUBLIC_BASE_URL || location.hostname) + this.$nuxt.$route.path;
+    const url = (process.env.NUXT_PUBLIC_BASE_URL || 'Domain name') + this.$nuxt.$route.path;
 
     return {
       title: pageTitle,

@@ -55,7 +55,7 @@ a {
 }
 
 .oswald {
-  font-family: "oswald";
+  font-family: "oswald", sans-serif;
 }
 
 
@@ -162,8 +162,7 @@ table {
     border-right: 1px solid $border-color;
     background-color: $color-secondary;
     color: $color-white;
-    word-break: break-all;
-    word-break: break-word;
+    overflow-wrap: anywhere;
     @media screen and (max-width: nth($breakpoint, 2)){
       padding: 0.25rem 0.5rem;
     }
@@ -174,8 +173,7 @@ table {
   td {
     border-right: 1px solid $border-color;
     padding: 0.5rem 1rem;
-    word-break: break-all;
-    word-break: break-word;
+    overflow-wrap: anywhere;
     @media screen and (max-width: nth($breakpoint, 2)){
       padding: 0.25rem 0.5rem;
     }

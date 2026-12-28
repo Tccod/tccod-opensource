@@ -1,15 +1,15 @@
 <template>
   <div class="toolbar">
     <div class="link-to-outside-group">
-      <a role="button" class="bpa-btn btn-link-to-outside" href="/" title="列印" @click.prevent="print()">
-        <p>列印頁面</p>
-      </a>
-      <a role="button" class="bpa-btn btn-link-to-outside" href="/" title="分享此頁至 Facebook" @click.prevent="shareToFacebook()">
-        <p>FB</p>
-      </a>
-      <a role="button" class="bpa-btn btn-link-to-outside" href="/" title="分享此頁至 Line" @click.prevent="shareToLine()">
-        <p>Line</p>
-      </a>
+      <bpa-button class="btn-link-to-outside" title="列印" @click="print()">
+        <span>列印頁面</span>
+      </bpa-button>
+      <bpa-button class="btn-link-to-outside" title="分享此頁至 Facebook" @click="shareToFacebook()">
+        <span>FB</span>
+      </bpa-button>
+      <bpa-button class="btn-link-to-outside" title="分享此頁至 Line" @click="shareToLine()">
+        <span>Line</span>
+      </bpa-button>
     </div>
   </div>
 </template>

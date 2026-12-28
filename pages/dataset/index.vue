@@ -133,6 +133,7 @@
                         xmlns="http://www.w3.org/2000/svg"
                         height="1em"
                         viewBox="0 0 576 512"
+                        aria-hidden="true"
                       >
                         <!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. -->
                         <path
@@ -250,7 +251,7 @@ export default defineComponent({
   },
   setup(_, { root }) {
     const pageTitle = computed(() => {
-      let title: string = pageTitle.value
+      let title: string = '資料集'
       if (root.$route.query.tags) {
         let tags = root.$route.query.tags;
         title = `${tags} 相關資料集`;
@@ -466,7 +467,7 @@ export default defineComponent({
     });
 
     onUnmounted(() => {
-      window.addEventListener("resize", checkResize);
+      window.removeEventListener("resize", checkResize);
     });
 
     return {
