@@ -39,8 +39,7 @@
 
 .custom-flex {
   display: flex;
-  word-break: break-all;
-  word-break: break-word;
+  overflow-wrap: anywhere;
   width: 100%;
   &.custom-flex--2cols {
     flex-direction: row;
@@ -61,12 +60,6 @@
     }
     .custom-flex-item--large {
       flex: 1;
-    }
-  }
-  .custom-flex-item {
-    &.custom-flex-item--left {
-    }
-    &.custom-flex-item--right {
     }
   }
   .#{$prefix}-accordion__item--open {
@@ -95,7 +88,7 @@
     font-size: 2rem;
     border-radius: 50%;
     color: $color-black;
-    p {
+    span {
       font-size: 0.75rem;
       text-align: center;
       margin: 0;

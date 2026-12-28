@@ -34,8 +34,8 @@
                 :::
               </a>
             </li>
-            <li @click="handleCloseMobileMenuBtn">
-              <nuxt-link to="/sitemap" title="前往 網站導覽">
+            <li>
+              <nuxt-link to="/sitemap" title="前往 網站導覽" @click.native="handleCloseMobileMenuBtn">
                 網站導覽
               </nuxt-link>
             </li>
@@ -116,7 +116,7 @@ export default defineComponent({
         label: '開發指南',
       },
       {
-        type: 'link',
+        type: 'external-link',
         url: 'https://datacenter.taichung.gov.tw/swagger/api-docs/',
         label: 'OPEN API',
       },

@@ -75,7 +75,7 @@
         margin: 0;
       }
       .download.bpa-btn {
-        color: #36558F;
+        color: darken($color-secondary, 5%);
         background-color: #accbe5;
         width: 5.5rem;
       }
@@ -87,4 +87,8 @@
   .click-more {
     text-align: center;
   }
+}
+
+.top-table th {
+  width: 30%;
 }
