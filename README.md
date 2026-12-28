@@ -115,7 +115,7 @@ sha256sum tccod-opensource-1.0.1.zip > tccod-opensource-1.0.1.zip.sha256
 
 ## License
 
-本專案使用了 [MIT](https://opensource.org/licenses/MIT) License
+本專案採用 [MIT License](LICENSE)，Copyright (c) 2024 臺中市政府。
 
 本專案有使用到的套件:
 | Name | License | Description |
